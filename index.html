@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLACHEM VINA | 정밀 표면처리 화학 솔루션</title>
+  <meta name="description" content="PLACHEM VINA는 한국의 기술력과 베트남 현지 생산 인프라를 기반으로 전자, 모바일, 정밀 금속 부품 산업에 최적화된 표면처리 화학 솔루션을 제공합니다." />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PLACHEM VINA - 베트남 최고의 표면처리 전문 기업" />
+  <meta property="og:description" content="한국 본사의 기술력을 바탕으로 한 베트남 최고의 전처리, 도금, 기자재 통합 솔루션을 제공합니다." />
+  <meta property="og:url" content="https://chic-bonbon-5459e3.netlify.app" />
+  <meta property="og:image" content="https://chic-bonbon-5459e3.netlify.app/og-image.jpg" />
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-2: #eef3f9;
+      --text: #162033;
+      --muted: #5a6780;
+      --primary: #0f2f57;
+      --primary-2: #174b8a;
+      --accent: #1f78ff;
+      --line: #dbe3ee;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans KR", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 24px;
+    }
+
+    .brand {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0d2341 0%, #153a69 55%, #1b5db1 100%);
+      color: #fff;
+      padding: 88px 0 76px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 999px;
+      font-size: 0.86rem;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      line-height: 1.16;
+      letter-spacing: -0.03em;
+    }
+
+    .hero p {
+      margin: 0;
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.88);
+      max-width: 760px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #fff;
+      color: var(--primary);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.24);
+      color: #fff;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .hero-card h3 {
+      margin: 0 0 14px;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    .hero-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: rgba(255,255,255,0.92);
+    }
+
+    section {
+      padding: 76px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+      max-width: 800px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 3vw, 2.6rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .grid-2, .grid-3, .grid-4 {
+      display: grid;
+      gap: 20px;
+    }
+
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgba(19, 40, 75, 0.05);
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .band {
+      background: var(--surface-2);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .stat strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.3rem;
+      color: var(--primary);
+    }
+
+    .process-step {
+      position: relative;
+      padding-top: 10px;
+    }
+
+    .process-step::before {
+      content: attr(data-step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .contact-box {
+      background: linear-gradient(180deg, #ffffff 0%, #f6f9fd 100%);
+    }
+
+    footer {
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .nav { align-items: flex-start; flex-direction: column; }
+      .menu { gap: 12px 16px; }
+      .hero { padding-top: 72px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">PLACHEM VINA</a>
+      <nav class="menu">
+        <a href="#about">회사소개</a>
+        <a href="#solutions">솔루션</a>
+        <a href="#technology">기술경쟁력</a>
+        <a href="#operations">운영인프라</a>
+        <a href="#partnership">파트너십</a>
+        <a href="#contact">문의하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Precision Surface Treatment Chemical Solutions</span>
+          <h1>정밀 표면처리 화학 솔루션의<br />신뢰할 수 있는 파트너</h1>
+          <p>
+            PLACHEM VINA는 한국의 기술력과 베트남 현지 생산 인프라를 기반으로,
+            전자·모바일·정밀 금속 부품 산업에 최적화된 표면처리 화학 솔루션을 제공합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#solutions">솔루션 보기</a>
+            <a class="btn btn-secondary" href="#contact">문의하기</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>핵심 강점</h3>
+          <ul>
+            <li>한국 본사 R&amp;D와 베트남 현지 생산의 유기적 연계</li>
+            <li>표면처리 전 공정을 아우르는 화학 솔루션 제공</li>
+            <li>빠른 현장 대응과 안정적인 공급 체계</li>
+            <li>약품 + 기자재를 함께 고려한 공정 지원</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">About Us</span>
+          <h2>PLACHEM VINA는 정밀 산업을 위한 B2B 화학 솔루션 기업입니다</h2>
+          <p>
+            베트남 박닌성을 거점으로 정밀 표면처리 화학 솔루션을 설계·제조·공급하며,
+            전자·모바일·정밀 금속 부품 산업 고객에게 공정 중심의 기술 지원을 제공합니다.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>전문 분야</h3>
+            <p>표면처리 공정에 필요한 전처리, 도금, 특수 화학 솔루션 및 기자재 지원</p>
+          </div>
+          <div class="card">
+            <h3>운영 거점</h3>
+            <p>베트남 박닌 현지 생산 및 공급 기반을 통해 고객 요구에 빠르게 대응</p>
+          </div>
+          <div class="card">
+            <h3>지향점</h3>
+            <p>단순 공급을 넘어 고객 공정의 효율과 안정성을 함께 높이는 전략적 기술 파트너</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="synergy">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Integrated Network</span>
+          <h2>한국의 기술력, 베트남의 생산 대응력</h2>
+          <p>
+            한국 본사의 연구개발 역량과 베트남 법인의 현지 생산·공급 체계를 연결하여
+            고객에게 보다 빠르고 효율적인 대응 환경을 제공합니다.
+          </p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>한국 본사</h3>
+            <ul>
+              <li>고난도 포뮬레이션 설계</li>
+              <li>신기술 개발 및 기술 검토</li>
+              <li>공정 과제 해결을 위한 기술 지원</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>베트남 법인</h3>
+            <ul>
+              <li>현지 생산 및 공급 대응</li>
+              <li>샘플 평가 및 고객 맞춤 대응</li>
+              <li>현장 중심의 커뮤니케이션과 지원</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Solutions</span>
+          <h2>표면처리 전 공정을 아우르는 솔루션</h2>
+          <p>
+            PLACHEM VINA는 전처리, 도금, 특수 화학 솔루션 및 기자재까지
+            공정 전반에 필요한 제품과 기술 지원을 함께 제공합니다.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>전처리 및 일반약품</h3>
+            <p>
+              산·알칼리류, 비철금속 원재료, 탈지제, 에칭제, 디스머트제 등
+              표면처리 기초 공정의 품질과 안정성을 위한 제품을 공급합니다.
+            </p>
+          </div>
+          <div class="card">
+            <h3>도금 및 특수 화학 솔루션</h3>
+            <p>
+              니켈, 동, 주석, 아연, 크롬, 은, 금 도금 솔루션과 화학도금,
+              아노다이징 관련 제품을 통해 정밀 부품의 기능성과 품질 향상에 기여합니다.
+            </p>
+          </div>
+          <div class="card">
+            <h3>기자재 및 공정 지원</h3>
+            <p>
+              테프론 히터, 온도 센서, 필터류, 헐셀 시험기 등 공정 운영에 필요한 기자재를 함께 제안하여
+              현장 적용성과 운영 효율을 높입니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="technology">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Technology</span>
+          <h2>현장에서 검증되는 기술 대응력</h2>
+          <p>
+            PLACHEM VINA는 실제 생산 환경에서 요구되는 품질 안정성, 경제성,
+            적용 가능성을 함께 고려한 솔루션을 제안합니다.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>티타늄 에칭제 대응</h3>
+            <p>정밀 부품 공정에 필요한 품질 안정성과 가격 경쟁력을 함께 고려한 솔루션 대응 경험</p>
+          </div>
+          <div class="card">
+            <h3>이종 접합 공정 대응</h3>
+            <p>금속과 수지 접합 공정에 필요한 화학 기술을 바탕으로 공정 신뢰성과 비용 절감을 지원</p>
+          </div>
+          <div class="card">
+            <h3>크로메이트 솔루션 운영 경험</h3>
+            <p>양산 환경에서 품질과 경제성을 함께 고려한 실무형 솔루션 제안</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="operations">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Operations</span>
+          <h2>안정적인 공급을 위한 현지 운영 기반</h2>
+          <p>
+            베트남 박닌 지역의 생산 거점을 기반으로,
+            고객 요구에 유연하게 대응할 수 있는 공급 체계를 운영하고 있습니다.
+          </p>
+        </div>
+        <div class="grid-4">
+          <div class="stat">
+            <strong>박닌 생산 거점</strong>
+            <span>현지 생산 및 공급 대응 기반</span>
+          </div>
+          <div class="stat">
+            <strong>Batch Traceability</strong>
+            <span>생산 로트 추적 관리 체계 운영</span>
+          </div>
+          <div class="stat">
+            <strong>유연한 공급 대응</strong>
+            <span>고객 요구에 맞춘 운영 대응</span>
+          </div>
+          <div class="stat">
+            <strong>현장 중심 지원</strong>
+            <span>빠른 커뮤니케이션과 기술 지원</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="partnership">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Partnership</span>
+          <h2>PLACHEM VINA의 협력 프로세스</h2>
+          <p>
+            고객의 요구사항을 이해하고, 평가·검토·개선 과정을 함께 수행하는
+            협력 방식을 지향합니다.
+          </p>
+        </div>
+        <div class="grid-4">
+          <div class="card process-step" data-step="1">
+            <h3>Requirements</h3>
+            <p>공정 요구사항과 적용 조건을 분석합니다.</p>
+          </div>
+          <div class="card process-step" data-step="2">
+            <h3>Evaluation</h3>
+            <p>샘플 평가와 테스트를 통해 적용 가능성을 검토합니다.</p>
+          </div>
+          <div class="card process-step" data-step="3">
+            <h3>Verification</h3>
+            <p>품질 및 생산 적용 조건을 확인합니다.</p>
+          </div>
+          <div class="card process-step" data-step="4">
+            <h3>Optimization</h3>
+            <p>지속적인 공정 개선과 공급 안정화를 함께 추진합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Contact</span>
+          <h2>문의 및 상담</h2>
+          <p>제품 공급, 샘플 평가, 기술 지원 및 협력 문의는 아래 연락처로 문의해 주시기 바랍니다.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card contact-box">
+            <h3>베트남 법인 | PLACHEM VINA CO., LTD</h3>
+            <p><strong>대표:</strong> Kim Taek Joong / CEO</p>
+            <p><strong>Mobile:</strong> 096-928-1228</p>
+            <p><strong>Tel:</strong> 0222-3952-060</p>
+            <p><strong>Fax:</strong> 0222-3952-061</p>
+            <p><strong>주소:</strong> Que Vo Industrial Zone, Phuong Lieu Commune, Que Vo Dist, Bac Ninh Province, Viet Nam</p>
+            <p><strong>이메일:</strong> plachem01@gmail.com</p>
+          </div>
+          <div class="card contact-box">
+            <h3>한국 본사 | (주)플라켐 / PLACHEM CO., LTD</h3>
+            <p><strong>대표이사:</strong> 김택중</p>
+            <p><strong>Mobile:</strong> 010-9766-1016</p>
+            <p><strong>Tel:</strong> 031-495-6688</p>
+            <p><strong>Fax:</strong> 031-492-1373</p>
+            <p><strong>주소:</strong> 경기도 안산시 단원구 산단로 341, 8층 802호 (신길동, 정우벤처타운2차)</p>
+            <p><strong>이메일:</strong> plachem2020@naver.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © PLACHEM VINA. All rights reserved.
+    </div>
+  </footer>
+  <style>
+    #backToTop {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+      z-index: 1000;
+    }
+    #backToTop.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    #backToTop:hover {
+      background-color: var(--primary-2);
+      transform: translateY(-3px);
+    }
+  </style>
+  <button id="backToTop" aria-label="Back to top">▲</button>
+  <script>
+    const backToTopBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add("show");
+      } else {
+        backToTopBtn.classList.remove("show");
+      }
+    });
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
